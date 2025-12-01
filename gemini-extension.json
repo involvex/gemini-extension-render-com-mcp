@@ -1,0 +1,11 @@
+{
+  "name": "render-com-mcp",
+  "version": "1.0.0",
+  "mcpServers": {
+    "render": {
+      "command": "node",
+      "args": ["${extensionPath}/start-server.js"],
+      "cwd": "${extensionPath}"
+    }
+  }
+}

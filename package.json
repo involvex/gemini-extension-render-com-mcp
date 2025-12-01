@@ -1,0 +1,27 @@
+{
+  "name": "render-com-mcp",
+  "version": "1.0.0",
+  "description": "Gemini CLI Extension for Render.com MCP Server",
+  "type": "module",
+  "main": "start-server.js",
+  "scripts": {
+    "start": "node start-server.js",
+    "build": "echo 'No build required - using remote MCP server'",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "keywords": [
+    "gemini-cli",
+    "mcp",
+    "render",
+    "extension"
+  ],
+  "author": "",
+  "license": "Apache-2.0",
+  "devDependencies": {
+    "@eslint/js": "^9.36.0",
+    "eslint": "^9.36.0",
+    "prettier": "^3.4.2"
+  }
+}
